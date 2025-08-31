@@ -1,0 +1,20 @@
+.container {
+  font-family: Arial, sans-serif;
+  width: 800px;
+  margin: 20px auto;
+}
+h2 {
+  color: #333;
+  margin-top: 0;
+}
+.block {
+  background: #f9f9f9;
+  border: 1px solid #B3E0FF;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+p {
+  color: #666;
+  line-height: 1.5;
+}
